@@ -1,0 +1,13 @@
+<svg width="800" height="900" viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g clip-path="url(#clip0_315_14327)">
+    <rect width="800" height="900" fill="url(#paint0_linear_315_14327)" />
+  </g>
+  <defs>
+    <linearGradient id="paint0_linear_315_14327" x1="-54.7917" y1="26.4395" x2="811.564" y2="94.2811"
+      gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A8571" />
+      <stop offset="0.810404" stop-color="#04734B" />
+    </linearGradient>
+  </defs>
+</svg>
